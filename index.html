@@ -1,288 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anthony Avila Gonzalez - Software Engineer & Cybersecurity</title>
-    <meta name="description" content="Portfolio of Anthony Avila Gonzalez, a software engineer at Cognite and Arizona State University computer science graduate focused on cybersecurity.">
-    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Anthony Avila Gonzalez is a software engineer at Cognite working on backend services and infrastructure for industrial AI.">
+    <meta name="theme-color" content="#f8f7f3">
+    <title>Anthony Avila Gonzalez · Software Engineer</title>
+    <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="#hero" class="logo" aria-label="Anthony Avila Gonzalez home">Anthony Avila Gonzalez</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="masthead shell">
+        <a class="monogram" href="#home" aria-label="Anthony Avila Gonzalez, home">A<span>.</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#experience">Experience</a>
+            <a href="assets/resume/AvilaGonzalezResume.pdf">Résumé <span aria-hidden="true">↗</span></a>
         </nav>
     </header>
 
-    <main>
-        <section id="hero" class="hero">
-            <div class="hero-content">
-                <p class="eyebrow">Software Engineer at Cognite · Cybersecurity</p>
-                <h1>Anthony Avila Gonzalez</h1>
-                <p class="hero-subtitle">Arizona State University computer science graduate building secure backend services, REST APIs, and industrial AI platform experiences.</p>
-                <div class="hero-cta">
-                    <a href="assets/resume/AvilaGonzalezResume.pdf" class="cta-button" download="Anthony_Avila_Gonzalez_Resume.pdf">Download Resume</a>
-                    <a href="#projects" class="ghost-button">View Projects</a>
-                </div>
-                <div class="hero-highlights">
-                    <div class="highlight-card">
-                        <span class="highlight-value">12%</span>
-                        <span class="highlight-label">Lower AI response latency</span>
-                    </div>
-                    <div class="highlight-card">
-                        <span class="highlight-value">45%</span>
-                        <span class="highlight-label">More actionable feedback</span>
-                    </div>
-                    <div class="highlight-card">
-                        <span class="highlight-value">3.5</span>
-                        <span class="highlight-label">ASU GPA</span>
-                    </div>
-                </div>
+    <main class="shell" id="main">
+        <section class="intro" id="home" aria-labelledby="name">
+            <p class="role-label">Software Engineer at Cognite</p>
+            <h1 id="name">Anthony Avila Gonzalez</h1>
+            <p class="lede">I build backend services and cloud infrastructure for industrial AI.</p>
+            <div class="profile-links" aria-label="Résumé and profiles" role="group">
+                <a class="resume-link" href="assets/resume/AvilaGonzalezResume.pdf">View résumé <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/aavila02">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://www.linkedin.com/in/a-anthony-g/">LinkedIn <span aria-hidden="true">↗</span></a>
             </div>
         </section>
 
-        <section id="about" class="about">
-            <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope" aria-hidden="true"></i>
-                            <a href="mailto:aanthonyg72@proton.me">aanthonyg72@proton.me</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-file-download" aria-hidden="true"></i>
-                            <a href="assets/resume/AvilaGonzalezResume.pdf" download="Anthony_Avila_Gonzalez_Resume.pdf">
-                                Download Resume
-                            </a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-passport" aria-hidden="true"></i>
-                            <span>U.S. Citizen</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fab fa-linkedin" aria-hidden="true"></i>
-                            <a href="https://linkedin.com/in/a-anthony-g" target="_blank" rel="noreferrer">LinkedIn Profile</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fab fa-github" aria-hidden="true"></i>
-                            <a href="https://github.com/aavila02" target="_blank" rel="noreferrer">GitHub Profile</a>
-                        </div>
-                    </div>
-                    <div class="about-text">
-                        <p>I'm a Software Engineer at Cognite and an Arizona State University graduate with a Bachelor of Science in Computer Science and an emphasis in cybersecurity.</p>
-                        <p>I build Python backend services and REST APIs for an industrial AI agent platform, with a focus on secure service boundaries, input validation, AI safety, and useful feedback systems.</p>
-                        <p>My experience spans AI platform engineering, full-stack development, cloud infrastructure, DevOps, and security across Cognite and Accenture. I enjoy turning complex technical and security requirements into reliable, scalable software.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="experience">
-            <div class="container">
-                <h2 class="section-title">Experience</h2>
-                
-                <div class="experience-item">
-                    <div class="experience-header">
+        <section class="section" id="experience" aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
+            <div class="section-content">
+                <article class="position">
+                    <header class="position-header">
                         <div>
-                            <div class="experience-title">Software Engineer</div>
-                            <div class="experience-company">Cognite · Tempe, AZ</div>
+                            <h3>Cognite</h3>
+                            <p>Software Engineer</p>
                         </div>
-                        <div class="experience-date">May 2026 – Present</div>
-                    </div>
-                    <ul class="experience-description">
-                        <li>Build and maintain Python backend services and REST APIs for an industrial AI agent platform, applying secure coding practices and input validation across service boundaries.</li>
-                        <li>Researched and benchmarked LLM Guardrails integration, optimizing latency and safety tradeoffs to reduce average response latency by 12%.</li>
-                        <li>Engineered a user feedback mechanism for qualitative AI error reports, increasing actionable security and quality submissions by 45%.</li>
-                    </ul>
-                </div>
-
-                <div class="experience-item">
-                    <div class="experience-header">
+                        <p class="date"><time datetime="2026-05">May 2026</time> – Present</p>
+                    </header>
+                    <dl class="focus-list">
                         <div>
-                            <div class="experience-title">Software Engineer Intern</div>
-                            <div class="experience-company">Cognite · Tempe, AZ</div>
+                            <dt>Cloud infrastructure</dt>
+                            <dd>Extended the platform’s code execution capabilities across cloud providers.</dd>
                         </div>
-                        <div class="experience-date">Feb 2026 – May 2026</div>
-                    </div>
-                    <ul class="experience-description">
-                        <li>Identified and resolved front-end vulnerabilities and software bugs, reducing reported UI issues by 30% and improving application stability.</li>
-                        <li>Developed a secure chat export feature with controlled data access, achieving 40% adoption among active users within its first month.</li>
-                    </ul>
-                </div>
-
-                <div class="experience-item">
-                    <div class="experience-header">
                         <div>
-                            <div class="experience-title">Technology Architecture Analyst</div>
-                            <div class="experience-company">Accenture · Los Angeles, CA</div>
+                            <dt>Usage billing</dt>
+                            <dd>Led a billing improvement across multiple AI providers, from design through rollout.</dd>
                         </div>
-                        <div class="experience-date">Jun 2025 – Aug 2025</div>
+                        <div>
+                            <dt>Production reliability</dt>
+                            <dd>Defined reliability goals, set up monitoring and alerting, and supported services on call.</dd>
+                        </div>
+                    </dl>
+                    <div class="previous-role">
+                        <p>Previously, Software Engineer Intern</p>
+                        <p class="date"><time datetime="2026-02">Feb</time> – <time datetime="2026-05">May 2026</time></p>
                     </div>
-                    <ul class="experience-description">
-                        <li>Diagnosed and remediated backend security vulnerabilities and logic defects in TypeScript services, decreasing crash frequency by 20%.</li>
-                        <li>Queried, cleansed, and validated large datasets through Amazon Athena, increasing downstream data accuracy by 32%.</li>
-                        <li>Supported CI/CD pipeline automation and Azure cloud deployments, reducing deployment time by 15%.</li>
-                    </ul>
-                </div>
+                </article>
+
+                <article class="position">
+                    <header class="position-header">
+                        <div>
+                            <h3>Accenture</h3>
+                            <p>Technology Architecture Analyst</p>
+                        </div>
+                        <p class="date"><time datetime="2025-06">Jun</time> – <time datetime="2025-08">Aug 2025</time></p>
+                    </header>
+                    <p class="summary">Worked on cloud deployments, CI/CD automation, and backend fixes in TypeScript services.</p>
+                </article>
             </div>
         </section>
 
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3 class="project-title">Ransomware Behavior Simulator</h3>
-                            <span class="project-year">Nov 2025</span>
-                        </div>
-                        <p class="project-meta">Python · Cryptography · Security Research</p>
-                        <ul class="project-details">
-                            <li>Architected a ransomware simulation platform using Fernet encryption, automated key management, and recursive file traversal for incident response training.</li>
-                            <li>Added path validation, automated backups, and a confined execution environment to prevent unintended system modifications.</li>
-                            <li>Designed a CLI with logging and encrypt, decrypt, backup, and restore operations covering the complete attack and recovery lifecycle.</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://github.com/aavila02/mini-ransomware-simulator" target="_blank" rel="noreferrer">Repository</a>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3 class="project-title">Password Manager</h3>
-                            <span class="project-year">Feb 2024</span>
-                        </div>
-                        <p class="project-meta">Python · Cryptography · JSON · Scrypt</p>
-                        <ul class="project-details">
-                            <li>Developed a secure password manager using AES-GCM encryption with unique nonce generation and Scrypt key derivation.</li>
-                            <li>Protected against brute-force and rainbow table attacks through memory-hard password derivation.</li>
-                            <li>Implemented encrypted JSON storage and secure retrieval while preserving credential confidentiality and integrity.</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://github.com/aavila02/PasswordManager" target="_blank" rel="noreferrer">Repository</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="projects-cta">
-                    <a href="https://github.com/aavila02" target="_blank" class="github-button" rel="noreferrer">
-                        <i class="fab fa-github" aria-hidden="true"></i>
-                        <span>View More on GitHub</span>
-                        <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-                    </a>
-                    <p class="github-note">Repositories, contributions, and experiments in progress.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="skills">
-            <div class="container">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <h3>Languages</h3>
-                        <div class="skill-list">
-                            <span class="skill-item">Java</span>
-                            <span class="skill-item">Python</span>
-                            <span class="skill-item">C</span>
-                            <span class="skill-item">C++</span>
-                            <span class="skill-item">SQL</span>
-                            <span class="skill-item">JavaScript</span>
-                            <span class="skill-item">TypeScript</span>
-                            <span class="skill-item">HTML/CSS</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>AI Engineering</h3>
-                        <div class="skill-list">
-                            <span class="skill-item">LangGraph</span>
-                            <span class="skill-item">LangChain</span>
-                            <span class="skill-item">LLM Guardrails</span>
-                            <span class="skill-item">REST APIs</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Cloud & DevOps</h3>
-                        <div class="skill-list">
-                            <span class="skill-item">AWS (Athena, S3)</span>
-                            <span class="skill-item">Microsoft Azure</span>
-                            <span class="skill-item">CI/CD Pipelines</span>
-                            <span class="skill-item">GitHub Actions</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Developer Tools</h3>
-                        <div class="skill-list">
-                            <span class="skill-item">Git</span>
-                            <span class="skill-item">VS Code</span>
-                            <span class="skill-item">Visual Studio</span>
-                            <span class="skill-item">IntelliJ</span>
-                            <span class="skill-item">Postman</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Cybersecurity Tools</h3>
-                        <div class="skill-list">
-                            <span class="skill-item">Wireshark</span>
-                            <span class="skill-item">Nmap</span>
-                            <span class="skill-item">Ghidra</span>
-                            <span class="skill-item">AES-GCM</span>
-                            <span class="skill-item">Fernet</span>
-                            <span class="skill-item">Scrypt</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Relevant Courses</h3>
-                        <div class="skill-list">
-                            <span class="skill-item">Network Security</span>
-                            <span class="skill-item">Network Forensics</span>
-                            <span class="skill-item">Operating Systems</span>
-                            <span class="skill-item">Information Assurance</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact">
-            <div class="container">
-                <div class="contact-card">
+        <section class="section" id="education" aria-labelledby="education-title">
+            <h2 id="education-title">Education</h2>
+            <article class="section-content">
+                <header class="position-header">
                     <div>
-                        <p class="eyebrow">Let's collaborate</p>
-                        <h2>Ready to chat?</h2>
-                        <p>I'm open to software engineering opportunities and security-focused collaborations. Reach out to discuss secure software, cloud systems, or applied AI.</p>
+                        <h3>Arizona State University</h3>
+                        <p>B.S. in Computer Science</p>
                     </div>
-                    <div class="contact-actions">
-                        <a href="mailto:aanthonyg72@proton.me" class="cta-button">Email Me</a>
-                        <a href="https://linkedin.com/in/a-anthony-g" target="_blank" rel="noreferrer" class="ghost-button">LinkedIn</a>
-                    </div>
-                </div>
-            </div>
+                    <p class="date"><time datetime="2026-05">May 2026</time></p>
+                </header>
+                <p class="summary">Emphasis in cybersecurity</p>
+            </article>
         </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Anthony Avila Gonzalez. All rights reserved.</p>
-        </div>
+    <footer class="footer shell">
+        <p>Anthony Avila Gonzalez</p>
+        <a href="https://www.linkedin.com/in/a-anthony-g/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>
